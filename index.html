@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Big Sis! 🎉</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Login Page -->
+    <div id="loginContainer" class="login-container active">
+        <div class="login-box">
+            <div class="login-content">
+                <h1 class="login-title">🎂 Welcome! 🎂</h1>
+                <p class="login-subtitle">Enter the secret password to unlock the birthday surprise!</p>
+                
+                <form id="loginForm" class="login-form">
+                    <div class="input-group">
+                        <input 
+                            type="password" 
+                            id="passwordInput" 
+                            placeholder="Enter password..." 
+                            class="password-input"
+                            required
+                        >
+                        <button type="button" id="togglePassword" class="toggle-btn">
+                            <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                    <button type="submit" class="login-btn">Unlock Surprise 🎁</button>
+                    <p id="errorMsg" class="error-msg"></p>
+                </form>
+                
+                <div class="hint">
+                    <p><i class="fas fa-lightbulb"></i> Hint: Think of something special! 💫</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Birthday Page -->
+    <div id="birthdayContainer" class="birthday-container">
+        <!-- Audio Player for Birthday Song -->
+        <audio id="birthdaySong" loop>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        </audio>
+
+        <!-- Confetti Container -->
+        <div id="confetti"></div>
+
+        <!-- Header -->
+        <header class="birthday-header">
+            <h1 class="main-title">
+                <span class="title-word">Happy</span>
+                <span class="title-word">Birthday</span>
+                <span class="title-word">Big</span>
+                <span class="title-word">Sis!</span>
+            </h1>
+            <p class="subtitle">🎉 Wishing you the most wonderful day ever! 🎉</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="birthday-content">
+            <!-- Birthday Girl Picture -->
+            <section class="photo-section">
+                <div class="photo-container">
+                    <img id="birthdayPhoto" src="image.jpn.jpeg" alt="Birthday Girl" class="birthday-photo">
+                    <div class="photo-overlay">
+                        <span class="heart">❤️</span>
+                        <span class="star">⭐</span>
+                        <span class="sparkle">✨</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Controls Section -->
+            <section class="controls-section">
+                <button id="songBtn" class="control-btn song-btn">
+                    <i class="fas fa-music"></i> Play Birthday Song
+                </button>
+                <button id="showSpeechBtn" class="control-btn speech-btn">
+                    <i class="fas fa-heart"></i> Read Family Message
+                </button>
+                <button id="toggleLights" class="control-btn lights-btn">
+                    <i class="fas fa-lightbulb"></i> Birthday Lights
+                </button>
+            </section>
+
+            <!-- Family Speech Modal -->
+            <div id="speechModal" class="modal">
+                <div class="modal-content">
+                    <span class="close-btn">&times;</span>
+                    <h2>A Message from Your Loving Family 💕</h2>
+                    <div class="speech-text">
+                        <p>Dear Sister,</p>
+                        <p>Today is your special day, and we wanted to take a moment to tell you how much you mean to us. You've been an incredible sister, friend, and inspiration to everyone around you.</p>
+                        
+                        <p>Your kindness, strength, and beautiful smile have touched so many hearts. You bring joy and laughter into our lives every single day, and we're so grateful for that.</p>
+                        
+                        <p>As you celebrate another year of your amazing life, we hope you feel how much you are loved and appreciated. Thank you for being the best big sister anyone could ask for!</p>
+                        
+                        <p>May this year bring you endless happiness, success in everything you do, and all the dreams you've always hoped for. You deserve nothing but the very best!</p>
+                        
+                        <p>With all our love and warmest wishes,<br>
+                        <strong>Your Loving Family 👨‍👩‍👧‍👦</strong></p>
+
+                        <div class="signatures">
+                            <p>✨ Mom & Dad</p>
+                            <p>✨ Brother/Sister</p>
+                            <p>✨ The Whole Family</p>
+                        </div>
+                    </div>
+                    <button class="close-speech-btn">Close</button>
+                </div>
+            </div>
+
+            <!-- Wishes Section -->
+            <section class="wishes-section">
+                <h2>Birthday Wishes 🎈</h2>
+                <div class="wishes-grid">
+                    <div class="wish-card">
+                        <div class="wish-emoji">🌟</div>
+                        <p>May your dreams come true!</p>
+                    </div>
+                    <div class="wish-card">
+                        <div class="wish-emoji">🎂</div>
+                        <p>Enjoy every moment of this special day!</p>
+                    </div>
+                    <div class="wish-card">
+                        <div class="wish-emoji">🎊</div>
+                        <p>A year filled with joy and laughter!</p>
+                    </div>
+                    <div class="wish-card">
+                        <div class="wish-emoji">🎁</div>
+                        <p>Thank you for being amazing!</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Countdown/Age Display -->
+            <section class="age-section">
+                <div class="age-display">
+                    <h3>Age</h3>
+                    <p id="ageDisplay" class="age-number">🎉</p>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="birthday-footer">
+                <p>Made with 💝 by your loving family | Happy Birthday! 🎉</p>
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
